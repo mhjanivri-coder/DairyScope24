@@ -1,0 +1,3 @@
+Changes:
+1) Selected animal preview now clears when switching registry subsection if the selected animal is not part of the newly visible list.
+2) Monthly Summary · Financial Year counts for Calvings, Stillbirths, Abortions, Mortality, and Lactations Completed are clickable and open animal-wise detail tables.
